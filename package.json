@@ -1,0 +1,26 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "Independent NASCAR fan blog covering Cup, O’Reilly Auto Parts Series, Craftsman Trucks, and ARCA.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WideOpenWeekly/wideopenweekly.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WideOpenWeekly/wideopenweekly.github.io/issues"
+  },
+  "homepage": "https://github.com/WideOpenWeekly/wideopenweekly.github.io#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  }
+}

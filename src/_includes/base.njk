@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }} | Wide Open Weekly</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ description | default('Independent NASCAR fan blog covering Cup, O’Reilly Auto Parts Series, Craftsman Trucks, and ARCA.') }}">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <a class="brand-lockup" href="/">
+        <img src="/images/logo.png" alt="Wide Open Weekly logo">
+        <div>
+          <span class="site-name">Wide Open Weekly</span>
+          <span class="site-tagline">NASCAR news without the corporate firesuit polish.</span>
+        </div>
+      </a>
+
+      <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/posts/">Posts</a>
+        <a href="/schedule/">Schedule</a>
+        <a href="/standings/">Standings</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+
+    <div class="site-banner">
+      <img src="/images/banner.png" alt="Wide Open Weekly NASCAR banner">
+    </div>
+  </header>
+
+  <main class="container">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <p>Wide Open Weekly is an independent NASCAR fan site. Not affiliated with NASCAR, ARCA, teams, tracks, or broadcasters.</p>
+  </footer>
+</body>
+</html>
